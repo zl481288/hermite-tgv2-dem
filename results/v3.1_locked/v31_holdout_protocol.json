@@ -1,0 +1,1381 @@
+{
+  "schema": "paper_a_v3_1_fresh_holdout_protocol",
+  "generated_at_utc": "2026-12-31T03:14:30.311019+00:00",
+  "status": "LOCKED_BEFORE_SOLVER",
+  "zero_overlap_validated": true,
+  "data_root": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles",
+  "output_dir": "C:\\Users\\le966\\Doubao\\chats\\2026-12-30\\new-chat-10\\paper_a_v3_1_fresh_holdout",
+  "seeds": [
+    42,
+    43
+  ],
+  "conditions": [
+    {
+      "id": "corrupt_outlier10",
+      "outlier_frac": 0.1
+    },
+    {
+      "id": "clean_outlier00",
+      "outlier_frac": 0.0
+    }
+  ],
+  "n_swiss_tiles": 10,
+  "n_us_tiles": 5,
+  "n_cells_per_condition": 30,
+  "statistical_unit": "tile mean over seeds 42/43; cells are nested paired observations",
+  "sampling": {
+    "obs_frac": 0.25,
+    "grad_frac": 0.25,
+    "noise_sigma": 0.12,
+    "stress": "canopy_gaps",
+    "outlier_bias_m": 2.2
+  },
+  "filter": {
+    "method": "local_affine_plane_neighborhood_residual_mad",
+    "k": 16,
+    "mad_multiplier": 5.0,
+    "min_sigma_m": 0.12,
+    "uses_true_outlier_mask": false,
+    "changes_evaluation_mask": false
+  },
+  "solver": {
+    "irls_rounds": 3,
+    "admm_iters": 180,
+    "conv_tol": 0.01,
+    "lam_g": 0.35,
+    "alpha1": 0.08,
+    "huber_d0_m": 0.25,
+    "density_config": {
+      "id": "dens_s3_a004_016",
+      "sigma_px": 3.0,
+      "alpha_min": 0.04,
+      "alpha_max": 0.16,
+      "tau_rho": 0.65
+    },
+    "density_alpha_range": [
+      0.04,
+      0.16
+    ],
+    "spectral_kernel": "unchanged 3x3 Fourier inverse; no L1/L2 transition; no over-relaxation"
+  },
+  "methods": [
+    "MAD_Prefilter_TGV",
+    "Frozen_Huber_L2g",
+    "MAD_Prefilter_TV1",
+    "TV1_ValHuber",
+    "MAD_Prefilter_TGV_lam_g0",
+    "TPS_RobustMAD_k32",
+    "OK_RobustMAD_k24",
+    "TPS_k32_smooth",
+    "OrdinaryKriging_k24_exp",
+    "TIN_Linear",
+    "IDW_k16_p2",
+    "Robust_Init"
+  ],
+  "primary_contrasts": [
+    {
+      "a": "MAD_Prefilter_TGV",
+      "b": "Frozen_Huber_L2g"
+    },
+    {
+      "a": "MAD_Prefilter_TGV",
+      "b": "MAD_Prefilter_TV1"
+    },
+    {
+      "a": "MAD_Prefilter_TGV",
+      "b": "TPS_RobustMAD_k32"
+    },
+    {
+      "a": "MAD_Prefilter_TGV",
+      "b": "OK_RobustMAD_k24"
+    }
+  ],
+  "metrics": [
+    "elev_mae",
+    "elev_p95",
+    "gap_p95",
+    "ridge_valley_mae",
+    "slope_mae",
+    "curv_mae",
+    "staircase_idx",
+    "d8_local_flow_match"
+  ],
+  "higher_better_metrics": [
+    "d8_local_flow_match"
+  ],
+  "margins": {
+    "elev_p95_m": 0.02,
+    "slope_mae_deg": 0.1,
+    "d8_pp": 0.5,
+    "gap_p95_m": 0.05,
+    "ridge_valley_mae_m": 0.02,
+    "staircase": 0.0001,
+    "hc_clean_reject_max": 0.05
+  },
+  "holdout_win_fractions": {
+    "cell_min_favorable_frac": 0.8,
+    "tile_min_favorable_frac": 0.8
+  },
+  "plot_export": {
+    "n_swiss": 2,
+    "n_us": 2,
+    "seed": 42,
+    "condition": "corrupt_outlier10",
+    "methods": [
+      "Frozen_Huber_L2g",
+      "MAD_Prefilter_TGV",
+      "MAD_Prefilter_TV1",
+      "TV1_ValHuber",
+      "MAD_Prefilter_TGV_lam_g0",
+      "TPS_RobustMAD_k32",
+      "OK_RobustMAD_k24"
+    ]
+  },
+  "historical_exclusion_counts": {
+    "dev": 5,
+    "v22": 10,
+    "v23": 5,
+    "unique_stems": 20,
+    "swiss_spatial_keys": 15,
+    "us_windows": 5
+  },
+  "overlap_check": {
+    "exact_stem_overlap": [],
+    "swiss_spatial_key_overlap": [],
+    "us_output_bbox_overlap": [],
+    "new_stems": [
+      "swissalti3d_2025_2635-1159_2_2056_5728",
+      "swissalti3d_2024_2610-1114_2_2056_5728",
+      "swissalti3d_2021_2508-1162_2_2056_5728",
+      "swissalti3d_2022_2638-1207_2_2056_5728",
+      "swissalti3d_2021_2573-1144_2_2056_5728",
+      "swissalti3d_2023_2735-1153_2_2056_5728",
+      "swissalti3d_2023_2784-1186_2_2056_5728",
+      "swissalti3d_2023_2822-1168_2_2056_5728",
+      "swissalti3d_2025_2570-1219_2_2056_5728",
+      "swissalti3d_2022_2650-1200_2_2056_5728",
+      "usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m",
+      "usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m",
+      "usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m",
+      "usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m",
+      "usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m"
+    ],
+    "new_swiss_spatial_keys": [
+      "2635-1159",
+      "2610-1114",
+      "2508-1162",
+      "2638-1207",
+      "2573-1144",
+      "2735-1153",
+      "2784-1186",
+      "2822-1168",
+      "2570-1219",
+      "2650-1200"
+    ],
+    "validated_at_utc": "2026-12-31T03:14:30.311019+00:00"
+  },
+  "swiss_tiles": [
+    {
+      "region": "Switzerland",
+      "site": "Jungfrau_Lauterbrunnen_alpine",
+      "landform": "high Alpine massif, glacial valley and steep rock slopes",
+      "requested_lon": 7.908,
+      "requested_lat": 46.585,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2025_2635-1159_2_2056_5728",
+      "spatial_key": "2635-1159",
+      "acquisition_year": 2025,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2025_2635-1159_2_2056_5728.tif",
+      "bytes": 1251925,
+      "sha256": "2a06c2af0ab343b405208db1f0df4d209ccf3a78f50013bd38afbc8c71c9457b",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2025_2635-1159/swissalti3d_2025_2635-1159_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.8952612,
+        46.5813052,
+        7.9083853,
+        46.5903537
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2635244.0,
+        1159244.0,
+        2635756.0,
+        1159756.0
+      ],
+      "output_center_x": 2635500.0,
+      "output_center_y": 1159500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2635244.0,
+        0.0,
+        -2.0,
+        1159756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2025_2635-1159_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 914.760986328125,
+        "elevation_max_m": 1455.945556640625,
+        "relief_p95_p5_m": 437.4220733642578,
+        "slope_p95_deg": 66.39733078399851
+      },
+      "relief_p95_p5_m": 437.4220733642578,
+      "slope_p95_deg": 66.39733078399851,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2025_2635-1159_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Val_d_Anniviers_alpine_valley",
+      "landform": "dry inner-Alpine valley and mountain ridges",
+      "requested_lon": 7.58,
+      "requested_lat": 46.18,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2024_2610-1114_2_2056_5728",
+      "spatial_key": "2610-1114",
+      "acquisition_year": 2024,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2024_2610-1114_2_2056_5728.tif",
+      "bytes": 1226616,
+      "sha256": "61ffdf67bc5fd82db2caf8a28fc4e14dce56cb6edf48d8bbd6affef1deb18f22",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2610-1114/swissalti3d_2024_2610-1114_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.568141,
+        46.1773803,
+        7.5811138,
+        46.1863914
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2610244.0,
+        1114244.0,
+        2610756.0,
+        1114756.0
+      ],
+      "output_center_x": 2610500.0,
+      "output_center_y": 1114500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2610244.0,
+        0.0,
+        -2.0,
+        1114756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2024_2610-1114_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1492.999267578125,
+        "elevation_max_m": 1850.5230712890625,
+        "relief_p95_p5_m": 230.35037231445312,
+        "slope_p95_deg": 43.85936059351522
+      },
+      "relief_p95_p5_m": 230.35037231445312,
+      "slope_p95_deg": 43.85936059351522,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2024_2610-1114_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Vallee_de_Joux_Jura_valley",
+      "landform": "Jura folded valley, forested slopes and pasture ridges",
+      "requested_lon": 6.25,
+      "requested_lat": 46.61,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2021_2508-1162_2_2056_5728",
+      "spatial_key": "2508-1162",
+      "acquisition_year": 2021,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2021_2508-1162_2_2056_5728.tif",
+      "bytes": 948797,
+      "sha256": "991c04c4ab39f76a5b6027632e3e08b2f6d5bcc1158ff588cd86c2e5d347370e",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2021_2508-1162/swissalti3d_2021_2508-1162_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        6.237655,
+        46.6029105,
+        6.250905,
+        46.6120421
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2508244.0,
+        1162244.0,
+        2508756.0,
+        1162756.0
+      ],
+      "output_center_x": 2508500.0,
+      "output_center_y": 1162500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2508244.0,
+        0.0,
+        -2.0,
+        1162756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2021_2508-1162_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1003.1170654296875,
+        "elevation_max_m": 1034.8292236328125,
+        "relief_p95_p5_m": 17.742401123046875,
+        "slope_p95_deg": 13.644593461014997
+      },
+      "relief_p95_p5_m": 17.742401123046875,
+      "slope_p95_deg": 13.644593461014997,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2021_2508-1162_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Napf_forealpine_dissected_hills",
+      "landform": "forested pre-Alpine molasse hills and dissected drainages",
+      "requested_lon": 7.95,
+      "requested_lat": 47.02,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2022_2638-1207_2_2056_5728",
+      "spatial_key": "2638-1207",
+      "acquisition_year": 2022,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2022_2638-1207_2_2056_5728.tif",
+      "bytes": 1221738,
+      "sha256": "46f444edb7d028247250dc63601df183ea9b0c587531c74a1240564c13f9e2fc",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2022_2638-1207/swissalti3d_2022_2638-1207_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.9383833,
+        47.0129054,
+        7.9516202,
+        47.0219583
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2638244.0,
+        1207244.0,
+        2638756.0,
+        1207756.0
+      ],
+      "output_center_x": 2638500.0,
+      "output_center_y": 1207500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2638244.0,
+        0.0,
+        -2.0,
+        1207756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2022_2638-1207_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 924.9458618164062,
+        "elevation_max_m": 1121.4110107421875,
+        "relief_p95_p5_m": 144.2078094482422,
+        "slope_p95_deg": 45.15887174054844
+      },
+      "relief_p95_p5_m": 144.2078094482422,
+      "slope_p95_deg": 45.15887174054844,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2022_2638-1207_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Gruyere_Pays_dEnhaut_foothills",
+      "landform": "pre-Alpine ridge-and-valley terrain",
+      "requested_lon": 7.1,
+      "requested_lat": 46.45,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2021_2573-1144_2_2056_5728",
+      "spatial_key": "2573-1144",
+      "acquisition_year": 2021,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2021_2573-1144_2_2056_5728.tif",
+      "bytes": 1140336,
+      "sha256": "a88007c4213120fc7ec7f8c049144b7a44b84dbf0835a73f1d14558db31b5c7d",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2021_2573-1144/swissalti3d_2021_2573-1144_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.0872067,
+        46.4467902,
+        7.100279,
+        46.4558255
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2573244.0,
+        1144244.0,
+        2573756.0,
+        1144756.0
+      ],
+      "output_center_x": 2573500.0,
+      "output_center_y": 1144500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2573244.0,
+        0.0,
+        -2.0,
+        1144756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2021_2573-1144_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1004.2550048828125,
+        "elevation_max_m": 1205.74853515625,
+        "relief_p95_p5_m": 130.22024536132812,
+        "slope_p95_deg": 43.49044634921515
+      },
+      "relief_p95_p5_m": 130.22024536132812,
+      "slope_p95_deg": 43.49044634921515,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2021_2573-1144_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Rheinwald_alpine_pass_region",
+      "landform": "high Alpine pass, valley floor and tributary gullies",
+      "requested_lon": 9.2,
+      "requested_lat": 46.52,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2023_2735-1153_2_2056_5728",
+      "spatial_key": "2735-1153",
+      "acquisition_year": 2023,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2735-1153_2_2056_5728.tif",
+      "bytes": 1181868,
+      "sha256": "64209a1593bd1ee1c43f6e60fadd90f89959e32464a8ee8bf8356c93a9b00247",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2735-1153/swissalti3d_2023_2735-1153_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        9.1978667,
+        46.5144849,
+        9.211188,
+        46.5236807
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2735244.0,
+        1153244.0,
+        2735756.0,
+        1153756.0
+      ],
+      "output_center_x": 2735500.0,
+      "output_center_y": 1153500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2735244.0,
+        0.0,
+        -2.0,
+        1153756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2735-1153_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 2119.809326171875,
+        "elevation_max_m": 2396.709228515625,
+        "relief_p95_p5_m": 164.19952392578125,
+        "slope_p95_deg": 49.58751091598286
+      },
+      "relief_p95_p5_m": 164.19952392578125,
+      "slope_p95_deg": 49.58751091598286,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2735-1153_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Davos_alpine_basin",
+      "landform": "high Alpine basin with forested valley sides",
+      "requested_lon": 9.85,
+      "requested_lat": 46.8,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2023_2784-1186_2_2056_5728",
+      "spatial_key": "2784-1186",
+      "acquisition_year": 2023,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2784-1186_2_2056_5728.tif",
+      "bytes": 1155139,
+      "sha256": "025fb511168b3bb40dd01762d0cba3e5564565403c13112d38f4d7ec26c56fe2",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2784-1186/swissalti3d_2023_2784-1186_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        9.8492668,
+        46.7994464,
+        9.8627645,
+        46.8087147
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2784244.0,
+        1186244.0,
+        2784756.0,
+        1186756.0
+      ],
+      "output_center_x": 2784500.0,
+      "output_center_y": 1186500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2784244.0,
+        0.0,
+        -2.0,
+        1186756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2784-1186_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1715.6549072265625,
+        "elevation_max_m": 1881.15185546875,
+        "relief_p95_p5_m": 110.15264892578125,
+        "slope_p95_deg": 38.7433453202012
+      },
+      "relief_p95_p5_m": 110.15264892578125,
+      "slope_p95_deg": 38.7433453202012,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2784-1186_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Val_Mustair_eastern_alpine_valley",
+      "landform": "inner-Alpine valley and steep tributary slopes",
+      "requested_lon": 10.35,
+      "requested_lat": 46.63,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2023_2822-1168_2_2056_5728",
+      "spatial_key": "2822-1168",
+      "acquisition_year": 2023,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2822-1168_2_2056_5728.tif",
+      "bytes": 1126992,
+      "sha256": "d2b74a98bbf92e9e97118f7ee0f9d548e99cc2770313bd02789262275a95b89c",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2822-1168/swissalti3d_2023_2822-1168_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        10.3379872,
+        46.6259962,
+        10.3515202,
+        46.6353188
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2822244.0,
+        1168244.0,
+        2822756.0,
+        1168756.0
+      ],
+      "output_center_x": 2822500.0,
+      "output_center_y": 1168500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2822244.0,
+        0.0,
+        -2.0,
+        1168756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2822-1168_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1715.8494873046875,
+        "elevation_max_m": 1990.7041015625,
+        "relief_p95_p5_m": 230.4322509765625,
+        "slope_p95_deg": 39.95372251193591
+      },
+      "relief_p95_p5_m": 230.4322509765625,
+      "slope_p95_deg": 39.95372251193591,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2023_2822-1168_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Chasseral_Jura_crest",
+      "landform": "Jura anticlinal crest and long forested ridge",
+      "requested_lon": 7.05,
+      "requested_lat": 47.13,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2025_2570-1219_2_2056_5728",
+      "spatial_key": "2570-1219",
+      "acquisition_year": 2025,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2025_2570-1219_2_2056_5728.tif",
+      "bytes": 1144561,
+      "sha256": "a062fbef182b3a23b4eae2988a020bb05d143363b222a0f150df220103536dd9",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2025_2570-1219/swissalti3d_2025_2570-1219_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.043224,
+        47.1213046,
+        7.0564684,
+        47.130344
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2570244.0,
+        1219244.0,
+        2570756.0,
+        1219756.0
+      ],
+      "output_center_x": 2570500.0,
+      "output_center_y": 1219500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2570244.0,
+        0.0,
+        -2.0,
+        1219756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2025_2570-1219_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1362.148681640625,
+        "elevation_max_m": 1555.4771728515625,
+        "relief_p95_p5_m": 139.49014282226562,
+        "slope_p95_deg": 22.98472848709043
+      },
+      "relief_p95_p5_m": 139.49014282226562,
+      "slope_p95_deg": 22.98472848709043,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2025_2570-1219_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "Switzerland",
+      "site": "Entlebuch_forealpine_hills",
+      "landform": "dissected fore-Alpine hills, moors and forested valleys",
+      "requested_lon": 8.1,
+      "requested_lat": 46.95,
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2022_2650-1200_2_2056_5728",
+      "spatial_key": "2650-1200",
+      "acquisition_year": 2022,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2022_2650-1200_2_2056_5728.tif",
+      "bytes": 1126187,
+      "sha256": "1948d165b7374324c82d3bc2f689f721c00f1948a6e6c4080de94300888e68d2",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2022_2650-1200/swissalti3d_2022_2650-1200_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        8.0954232,
+        46.9491284,
+        8.1086705,
+        46.9581992
+      ],
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "output_window_px": [
+        256,
+        256
+      ],
+      "output_bbox": [
+        2650244.0,
+        1200244.0,
+        2650756.0,
+        1200756.0
+      ],
+      "output_center_x": 2650500.0,
+      "output_center_y": 1200500.0,
+      "transform": [
+        2.0,
+        0.0,
+        2650244.0,
+        0.0,
+        -2.0,
+        1200756.0
+      ],
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2022_2650-1200_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1027.3150634765625,
+        "elevation_max_m": 1196.5302734375,
+        "relief_p95_p5_m": 135.576171875,
+        "slope_p95_deg": 39.89754029578341
+      },
+      "relief_p95_p5_m": 135.576171875,
+      "slope_p95_deg": 39.89754029578341,
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\swissalti3d_2022_2650-1200_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    }
+  ],
+  "us_tiles": [
+    {
+      "region": "United_States",
+      "us_region": "New_England",
+      "site": "White_Mountains_New_Hampshire",
+      "landform": "glaciated crystalline mountains and forested valleys",
+      "requested_lon": -71.3,
+      "requested_lat": 44.12,
+      "stem": "usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m.tif",
+      "bytes": 163449,
+      "sha256": "7233c96dba95ba8c9741fa599300641bc0155a27424eaa1dbc6c3b42285c91cb",
+      "source_title": "USGS 1 Meter 19 x31y489 NH_Umbagog_LiDAR_2016_D16",
+      "source_id": "6657b463d34ef3137d35f31d",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NH_Umbagog_LiDAR_2016_D16/TIFF/USGS_1M_19_x31y489_NH_Umbagog_LiDAR_2016_D16.tif",
+      "epsg": 26919,
+      "selected_center_x_m": 315970.5002729284,
+      "selected_center_y_m": 4887773.499643696,
+      "output_bbox": [
+        315714.5002729284,
+        4887517.499643696,
+        316226.5002729284,
+        4888029.499643696
+      ],
+      "selection_reason": "clamped_nearest_complete_window",
+      "offset_easting_m": 0.48259387811413035,
+      "offset_northing_m": 0.2453428851440549,
+      "min_requested_center_distance_to_v23_km": 1316.9994182542284,
+      "downsampling": "exact 2x2 mean of 1 m samples",
+      "shape": [
+        256,
+        256
+      ],
+      "dx": 2.0,
+      "dy": 2.0,
+      "valid_frac": 1.0,
+      "stats_2m": {
+        "z_min": 608.983642578125,
+        "z_max": 878.2922973632812,
+        "z_mean": 724.4962251931429,
+        "relief_p95_p5_m": 220.5458526611328,
+        "slope_p50_deg": 24.73780434080576,
+        "slope_p95_deg": 39.813035805383166,
+        "slope_max_deg": 66.32310626449807
+      },
+      "relief_p95_p5_m": 220.5458526611328,
+      "slope_p95_deg": 39.813035805383166,
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 19 x31y489 NH_Umbagog_LiDAR_2016_D16",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NH_Umbagog_LiDAR_2016_D16/TIFF/USGS_1M_19_x31y489_NH_Umbagog_LiDAR_2016_D16.tif",
+          "status": "selected"
+        }
+      ],
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m.tif",
+        "crs": "EPSG:26919",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": "None",
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "United_States",
+      "us_region": "Northern_Rockies",
+      "site": "Gallatin_Range_Northern_Rockies_MT",
+      "landform": "Northern Rockies fault-block range and intermontane valley",
+      "requested_lon": -111.05,
+      "requested_lat": 45.45,
+      "stem": "usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m.tif",
+      "bytes": 143912,
+      "sha256": "fd03e1e6aabb564b719132de7946b20f7068068972c31127818bc22f13acf8dd",
+      "source_title": "USGS 1 Meter 12 x49y504 MT_RavalliGraniteCusterPowder_2019_B19",
+      "source_id": "63abdc61d34e92aad3ca10b8",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/MT_RavalliGraniteCusterPowder_2019_B19/TIFF/USGS_1M_12_x49y504_MT_RavalliGraniteCusterPowder_2019_B19.tif",
+      "epsg": 26912,
+      "selected_center_x_m": 495090.49997018103,
+      "selected_center_y_m": 5032942.500046825,
+      "output_bbox": [
+        494834.49997018103,
+        5032686.500046825,
+        495346.49997018103,
+        5033198.500046825
+      ],
+      "selection_reason": "projected_offset_search",
+      "offset_easting_m": -999.7040115141426,
+      "offset_northing_m": -0.38981850631535053,
+      "min_requested_center_distance_to_v23_km": 721.5122182363518,
+      "downsampling": "exact 2x2 mean of 1 m samples",
+      "shape": [
+        256,
+        256
+      ],
+      "dx": 2.0,
+      "dy": 2.0,
+      "valid_frac": 1.0,
+      "stats_2m": {
+        "z_min": 2538.571044921875,
+        "z_max": 2671.20947265625,
+        "z_mean": 2597.7427116259933,
+        "relief_p95_p5_m": 111.86358642578125,
+        "slope_p50_deg": 18.80511659613449,
+        "slope_p95_deg": 34.29057740063992,
+        "slope_max_deg": 64.89414227430535
+      },
+      "relief_p95_p5_m": 111.86358642578125,
+      "slope_p95_deg": 34.29057740063992,
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 12 x49y504 MT_RavalliGraniteCusterPowder_2019_B19",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/MT_RavalliGraniteCusterPowder_2019_B19/TIFF/USGS_1M_12_x49y504_MT_RavalliGraniteCusterPowder_2019_B19.tif",
+          "status": "selected"
+        }
+      ],
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m.tif",
+        "crs": "EPSG:26912",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": "None",
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "United_States",
+      "us_region": "Washington_Cascades",
+      "site": "Cascades_Kittitas_Washington",
+      "landform": "Cascade forested volcanic slopes and incised valleys",
+      "requested_lon": -121.42,
+      "requested_lat": 47.39,
+      "stem": "usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m.tif",
+      "bytes": 151669,
+      "sha256": "84d11135222df50de4d5f5c1091c843805442228252ba0e5e66361f49361e119",
+      "source_title": "USGS 1 Meter 10 x61y525 WA_EasternCascades_2019_B19",
+      "source_id": "632a9bf6d34e71c6d67b978d",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/WA_EasternCascades_2019_B19/TIFF/USGS_1M_10_x61y525_WA_EasternCascades_2019_B19.tif",
+      "epsg": 26910,
+      "selected_center_x_m": 619242.4999921946,
+      "selected_center_y_m": 5249715.500049527,
+      "output_bbox": [
+        618986.4999921946,
+        5249459.500049527,
+        619498.4999921946,
+        5249971.500049527
+      ],
+      "selection_reason": "clamped_nearest_complete_window",
+      "offset_easting_m": 0.19202417216729373,
+      "offset_northing_m": 0.4329610988497734,
+      "min_requested_center_distance_to_v23_km": 359.6059854230357,
+      "downsampling": "exact 2x2 mean of 1 m samples",
+      "shape": [
+        256,
+        256
+      ],
+      "dx": 2.0,
+      "dy": 2.0,
+      "valid_frac": 1.0,
+      "stats_2m": {
+        "z_min": 1047.5794677734375,
+        "z_max": 1108.017578125,
+        "z_mean": 1085.207387926057,
+        "relief_p95_p5_m": 31.57781982421875,
+        "slope_p50_deg": 8.99828550154593,
+        "slope_p95_deg": 20.11288973567028,
+        "slope_max_deg": 45.3975372968742
+      },
+      "relief_p95_p5_m": 31.57781982421875,
+      "slope_p95_deg": 20.11288973567028,
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 10 x61y525 WA_EasternCascades_2019_B19",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/WA_EasternCascades_2019_B19/TIFF/USGS_1M_10_x61y525_WA_EasternCascades_2019_B19.tif",
+          "status": "selected"
+        }
+      ],
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m.tif",
+        "crs": "EPSG:26910",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": "None",
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "United_States",
+      "us_region": "Utah_Wasatch",
+      "site": "Wasatch_Range_Utah",
+      "landform": "steep normal-fault mountain front and alluvial valleys",
+      "requested_lon": -111.62,
+      "requested_lat": 40.55,
+      "stem": "usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m.tif",
+      "bytes": 148414,
+      "sha256": "0d17041e48a4987a87e0cebbabb75060a4466a67ef07ac8a62e15f837f20c056",
+      "source_title": "USGS 1 Meter 12 x44y449 NV_USFSR4_D23",
+      "source_id": "6a4c60781ba49be4d7c31009",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NV_USFSR4_D23/TIFF/USGS_1M_12_x44y449_NV_USFSR4_D23.tif",
+      "epsg": 26912,
+      "selected_center_x_m": 447503.5000155927,
+      "selected_center_y_m": 4488989.500013446,
+      "output_bbox": [
+        447247.5000155927,
+        4488733.500013446,
+        447759.5000155927,
+        4489245.500013446
+      ],
+      "selection_reason": "clamped_nearest_complete_window",
+      "offset_easting_m": -0.3720151138259098,
+      "offset_northing_m": 0.09635081700980663,
+      "min_requested_center_distance_to_v23_km": 508.3566242266695,
+      "downsampling": "exact 2x2 mean of 1 m samples",
+      "shape": [
+        256,
+        256
+      ],
+      "dx": 2.0,
+      "dy": 2.0,
+      "valid_frac": 1.0,
+      "stats_2m": {
+        "z_min": 2665.708740234375,
+        "z_max": 3022.85400390625,
+        "z_mean": 2846.3389754854143,
+        "relief_p95_p5_m": 265.720703125,
+        "slope_p50_deg": 33.33692051286154,
+        "slope_p95_deg": 51.05926682583572,
+        "slope_max_deg": 83.16996687210188
+      },
+      "relief_p95_p5_m": 265.720703125,
+      "slope_p95_deg": 51.05926682583572,
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 12 x44y449 NV_USFSR4_D23",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NV_USFSR4_D23/TIFF/USGS_1M_12_x44y449_NV_USFSR4_D23.tif",
+          "status": "selected"
+        }
+      ],
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m.tif",
+        "crs": "EPSG:26912",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": "None",
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    },
+    {
+      "region": "United_States",
+      "us_region": "Pennsylvania_Allegheny_Plateau",
+      "site": "Allegheny_Plateau_Pennsylvania",
+      "landform": "dissected Appalachian Plateau forested hills",
+      "requested_lon": -78.45,
+      "requested_lat": 40.25,
+      "stem": "usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m.tif",
+      "bytes": 155598,
+      "sha256": "98e8b5717438b2f12001028728e562d09d0cc5d49eea0459277233a524a303de",
+      "source_title": "USGS 1 Meter 17 x71y446 PA_Northcentral_2019_B19",
+      "source_id": "62720909d34e76103cd58d32",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/PA_Northcentral_2019_B19/TIFF/USGS_1M_17_x71y446_PA_Northcentral_2019_B19.tif",
+      "epsg": 26917,
+      "selected_center_x_m": 716883.4999807294,
+      "selected_center_y_m": 4458624.50000873,
+      "output_bbox": [
+        716627.4999807294,
+        4458368.50000873,
+        717139.4999807294,
+        4458880.50000873
+      ],
+      "selection_reason": "clamped_nearest_complete_window",
+      "offset_easting_m": 0.18026459717657417,
+      "offset_northing_m": -0.38081436417996883,
+      "min_requested_center_distance_to_v23_km": 601.412051566821,
+      "downsampling": "exact 2x2 mean of 1 m samples",
+      "shape": [
+        256,
+        256
+      ],
+      "dx": 2.0,
+      "dy": 2.0,
+      "valid_frac": 1.0,
+      "stats_2m": {
+        "z_min": 487.60955810546875,
+        "z_max": 656.74609375,
+        "z_mean": 556.7138877967373,
+        "relief_p95_p5_m": 115.74418640136719,
+        "slope_p50_deg": 12.407624091599978,
+        "slope_p95_deg": 24.640665447957545,
+        "slope_max_deg": 43.27785731312923
+      },
+      "relief_p95_p5_m": 115.74418640136719,
+      "slope_p95_deg": 24.640665447957545,
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 17 x71y446 PA_Northcentral_2019_B19",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/PA_Northcentral_2019_B19/TIFF/USGS_1M_17_x71y446_PA_Northcentral_2019_B19.tif",
+          "status": "selected"
+        }
+      ],
+      "final_loader_meta": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_v3_1_fresh_holdout_tiles\\usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m.tif",
+        "crs": "EPSG:26917",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": "None",
+        "shape": "[256, 256]",
+        "valid_frac": 1.0
+      }
+    }
+  ]
+}

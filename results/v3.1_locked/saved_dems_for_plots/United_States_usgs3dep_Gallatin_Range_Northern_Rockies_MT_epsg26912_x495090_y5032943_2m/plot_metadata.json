@@ -1,0 +1,21 @@
+{
+  "region": "United_States",
+  "site": "Gallatin_Range_Northern_Rockies_MT",
+  "tile": "usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m",
+  "seed": 42,
+  "condition": "corrupt_outlier10",
+  "dx": 2.0,
+  "shape": [
+    256,
+    256
+  ],
+  "methods": [
+    "Frozen_Huber_L2g",
+    "MAD_Prefilter_TGV",
+    "MAD_Prefilter_TV1",
+    "TV1_ValHuber",
+    "MAD_Prefilter_TGV_lam_g0",
+    "TPS_RobustMAD_k32",
+    "OK_RobustMAD_k24"
+  ]
+}

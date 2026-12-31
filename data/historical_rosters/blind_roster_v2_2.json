@@ -1,0 +1,860 @@
+{
+  "schema": "paper_a_blind_roster_v2_2",
+  "generated_at_utc": "2026-12-31T01:11:54Z",
+  "source": "swisstopo public STAC ch.swisstopo.swissalti3d",
+  "selection_rule": "one latest valid 2m EPSG:2056 256x256-center-crop tile per dispersed site; dev spatial keys excluded; nearest valid replacement within expanding radius",
+  "dev_stems_excluded": [
+    "swissalti3d_2022_2648-1183_2_2056_5728",
+    "swissalti3d_2022_2653-1184_2_2056_5728",
+    "swissalti3d_2025_2642-1181_2_2056_5728",
+    "swissalti3d_2025_2643-1179_2_2056_5728",
+    "swissalti3d_2025_2646-1174_2_2056_5728"
+  ],
+  "dev_spatial_keys_excluded": [
+    "2642-1181",
+    "2643-1179",
+    "2646-1174",
+    "2648-1183",
+    "2653-1184"
+  ],
+  "overlap_exact_stems": [],
+  "overlap_spatial_keys": [],
+  "n_tiles": 10,
+  "plot_top3_relief_stems": [
+    "swissalti3d_2022_2685-1167_2_2056_5728",
+    "swissalti3d_2022_2708-1123_2_2056_5728",
+    "swissalti3d_2026_2750-1234_2_2056_5728"
+  ],
+  "tiles": [
+    {
+      "site": "Zermatt_alpine_ridge",
+      "requested_center_wgs84": [
+        7.7491,
+        46.0207
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2024_2623-1096_2_2056_5728",
+      "spatial_key": "2623-1096",
+      "acquisition_year": 2024,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2024_2623-1096_2_2056_5728.tif",
+      "bytes": 1181514,
+      "sha256": "d883b2e5a0eaa6696b87e43f20c8fef39cf4c1ee1cc1583a0cf681ff2768e44a",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2024_2623-1096/swissalti3d_2024_2623-1096_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.7356033,
+        46.0151256,
+        7.7485652,
+        46.0241557
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2024_2623-1096_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1606.918701171875,
+      "elevation_max_m": 1909.17041015625,
+      "relief_p95_p5_m": 172.73611450195312,
+      "slope_p95_deg": 49.18122531821713
+    },
+    {
+      "site": "Upper_Engadin_high_valley",
+      "requested_center_wgs84": [
+        9.8386,
+        46.4978
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2023_2784-1152_2_2056_5728",
+      "spatial_key": "2784-1152",
+      "acquisition_year": 2023,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2023_2784-1152_2_2056_5728.tif",
+      "bytes": 896932,
+      "sha256": "7ffaf519365046d1cd133a0a0a7864228254e16043f3ec72a6208a56c4ccd706",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2023_2784-1152/swissalti3d_2023_2784-1152_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        9.8356595,
+        46.4937433,
+        9.8490788,
+        46.5030103
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2023_2784-1152_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1767.821044921875,
+      "elevation_max_m": 1911.78173828125,
+      "relief_p95_p5_m": 109.36312866210938,
+      "slope_p95_deg": 40.44726915557677
+    },
+    {
+      "site": "Verzasca_steep_valley",
+      "requested_center_wgs84": [
+        8.8406,
+        46.2586
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2022_2708-1123_2_2056_5728",
+      "spatial_key": "2708-1123",
+      "acquisition_year": 2022,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2022_2708-1123_2_2056_5728.tif",
+      "bytes": 1289068,
+      "sha256": "55aa63e8e3b1a1b4bc960d8b3d869efc7cf5f1b33f998345ece22a0134acda1a",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2022_2708-1123/swissalti3d_2022_2708-1123_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        8.8391277,
+        46.2496019,
+        8.852326,
+        46.2587574
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2022_2708-1123_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 499.2725830078125,
+      "elevation_max_m": 920.3515014648438,
+      "relief_p95_p5_m": 339.8031311035156,
+      "slope_p95_deg": 55.50555816309072
+    },
+    {
+      "site": "Creux_du_Van_Jura_ridge",
+      "requested_center_wgs84": [
+        6.7236,
+        46.9336
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2021_2545-1198_2_2056_5728",
+      "spatial_key": "2545-1198",
+      "acquisition_year": 2021,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2021_2545-1198_2_2056_5728.tif",
+      "bytes": 1138893,
+      "sha256": "81dd913c7985a5f6fd1fd40b398498ab61af232a8a371df47bd91771b2bb4629",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2021_2545-1198/swissalti3d_2021_2545-1198_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        6.7162875,
+        46.9308077,
+        6.7295393,
+        46.9398848
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2021_2545-1198_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1099.3502197265625,
+      "elevation_max_m": 1447.837158203125,
+      "relief_p95_p5_m": 301.3359069824219,
+      "slope_p95_deg": 44.94682842566591
+    },
+    {
+      "site": "Alpstein_limestone_ridge",
+      "requested_center_wgs84": [
+        9.4269,
+        47.2478
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2026_2750-1234_2_2056_5728",
+      "spatial_key": "2750-1234",
+      "acquisition_year": 2026,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2750-1234_2_2056_5728.tif",
+      "bytes": 1341057,
+      "sha256": "56e8000bdb260e94eab1ccc8faf9baf675e6d56f9a56ec58aa3097833f395124",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2026_2750-1234/swissalti3d_2026_2750-1234_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        9.4199121,
+        47.2396499,
+        9.4334507,
+        47.2488695
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2750-1234_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1291.46240234375,
+      "elevation_max_m": 1884.287109375,
+      "relief_p95_p5_m": 325.0272521972656,
+      "slope_p95_deg": 71.18170570440901
+    },
+    {
+      "site": "Emmental_forealpine_hills",
+      "requested_center_wgs84": [
+        7.7489,
+        46.9508
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2025_2623-1200_2_2056_5728",
+      "spatial_key": "2623-1200",
+      "acquisition_year": 2025,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2025_2623-1200_2_2056_5728.tif",
+      "bytes": 950925,
+      "sha256": "a4dc864d17f69b789f1235973bd4131b0daea10164008fc08a9a0465fde7777d",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2025_2623-1200/swissalti3d_2025_2623-1200_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.7407617,
+        46.9506513,
+        7.7539503,
+        46.9596818
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2025_2623-1200_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 634.5338745117188,
+      "elevation_max_m": 660.9739379882812,
+      "relief_p95_p5_m": 23.475662231445312,
+      "slope_p95_deg": 27.312133072982736
+    },
+    {
+      "site": "Gotthard_alpine_pass",
+      "requested_center_wgs84": [
+        8.5614,
+        46.6556
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2022_2685-1167_2_2056_5728",
+      "spatial_key": "2685-1167",
+      "acquisition_year": 2022,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2022_2685-1167_2_2056_5728.tif",
+      "bytes": 1142498,
+      "sha256": "57c1e03c751143f17f9ed6a40d497d7b3cc2dd5733b98870745fda5d22d6139c",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2022_2685-1167/swissalti3d_2022_2685-1167_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        8.5489944,
+        46.6487024,
+        8.5622427,
+        46.6578251
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2022_2685-1167_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1644.0323486328125,
+      "elevation_max_m": 2070.83642578125,
+      "relief_p95_p5_m": 350.7021179199219,
+      "slope_p95_deg": 51.45455874771706
+    },
+    {
+      "site": "Glarus_steep_alpine_valley",
+      "requested_center_wgs84": [
+        9.0679,
+        47.0404
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2026_2723-1211_2_2056_5728",
+      "spatial_key": "2723-1211",
+      "acquisition_year": 2026,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2723-1211_2_2056_5728.tif",
+      "bytes": 1229311,
+      "sha256": "fb025c3ec4123dedad0891c65b2affcb4ae2fed91a756a2721e0b0f417d2ddbf",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2026_2723-1211/swissalti3d_2026_2723-1211_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        9.0571273,
+        47.0384361,
+        9.0705557,
+        47.0476155
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2723-1211_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 471.70526123046875,
+      "elevation_max_m": 558.6234741210938,
+      "relief_p95_p5_m": 38.42671203613281,
+      "slope_p95_deg": 30.765971266425108
+    },
+    {
+      "site": "Diablerets_alpine_massif",
+      "requested_center_wgs84": [
+        7.1586,
+        46.3536
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2021_2578-1133_2_2056_5728",
+      "spatial_key": "2578-1133",
+      "acquisition_year": 2021,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2021_2578-1133_2_2056_5728.tif",
+      "bytes": 1103779,
+      "sha256": "74edc8c6efceec17d301c12bc295fa7e6d8d4725ffe8f339aeaac76da67674a7",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2021_2578-1133/swissalti3d_2021_2578-1133_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        7.1528102,
+        46.3480225,
+        7.1658479,
+        46.3570502
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2021_2578-1133_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1154.4674072265625,
+      "elevation_max_m": 1304.4075927734375,
+      "relief_p95_p5_m": 112.00033569335938,
+      "slope_p95_deg": 32.94444942133583
+    },
+    {
+      "site": "Toggenburg_forealpine_hills",
+      "requested_center_wgs84": [
+        9.1028,
+        47.2047
+      ],
+      "search_radius_deg": 0.012,
+      "stem": "swissalti3d_2026_2726-1229_2_2056_5728",
+      "spatial_key": "2726-1229",
+      "acquisition_year": 2026,
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2726-1229_2_2056_5728.tif",
+      "bytes": 1270333,
+      "sha256": "83bbc7926e6f471fd32a09f3a7d28a829975864b918366a962e745c905fba3b7",
+      "stac_href": "https://data.geo.admin.ch/ch.swisstopo.swissalti3d/swissalti3d_2026_2726-1229/swissalti3d_2026_2726-1229_2_2056_5728.tif",
+      "stac_bbox_wgs84": [
+        9.101611,
+        47.1997388,
+        9.1150873,
+        47.2089229
+      ],
+      "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2726-1229_2_2056_5728.tif",
+      "crs": "EPSG:2056",
+      "linear_units": "metre",
+      "linear_units_factor": 1.0,
+      "dx": 2.0,
+      "dy": 2.0,
+      "nodata": -9999.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "epsg": 2056,
+      "source_shape": [
+        500,
+        500
+      ],
+      "center_shape": [
+        256,
+        256
+      ],
+      "center_valid_frac": 1.0,
+      "elevation_min_m": 1257.983642578125,
+      "elevation_max_m": 1485.8179931640625,
+      "relief_p95_p5_m": 159.77859497070312,
+      "slope_p95_deg": 40.903400154454204
+    }
+  ],
+  "validation_attempts": [
+    {
+      "site": "Zermatt_alpine_ridge",
+      "stem": "swissalti3d_2024_2623-1096_2_2056_5728",
+      "spatial_key": "2623-1096",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2024_2623-1096_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1606.918701171875,
+        "elevation_max_m": 1909.17041015625,
+        "relief_p95_p5_m": 172.73611450195312,
+        "slope_p95_deg": 49.18122531821713
+      }
+    },
+    {
+      "site": "Upper_Engadin_high_valley",
+      "stem": "swissalti3d_2023_2784-1152_2_2056_5728",
+      "spatial_key": "2784-1152",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2023_2784-1152_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1767.821044921875,
+        "elevation_max_m": 1911.78173828125,
+        "relief_p95_p5_m": 109.36312866210938,
+        "slope_p95_deg": 40.44726915557677
+      }
+    },
+    {
+      "site": "Verzasca_steep_valley",
+      "stem": "swissalti3d_2022_2708-1123_2_2056_5728",
+      "spatial_key": "2708-1123",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2022_2708-1123_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 499.2725830078125,
+        "elevation_max_m": 920.3515014648438,
+        "relief_p95_p5_m": 339.8031311035156,
+        "slope_p95_deg": 55.50555816309072
+      }
+    },
+    {
+      "site": "Creux_du_Van_Jura_ridge",
+      "stem": "swissalti3d_2021_2545-1198_2_2056_5728",
+      "spatial_key": "2545-1198",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2021_2545-1198_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1099.3502197265625,
+        "elevation_max_m": 1447.837158203125,
+        "relief_p95_p5_m": 301.3359069824219,
+        "slope_p95_deg": 44.94682842566591
+      }
+    },
+    {
+      "site": "Alpstein_limestone_ridge",
+      "stem": "swissalti3d_2026_2750-1234_2_2056_5728",
+      "spatial_key": "2750-1234",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2750-1234_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1291.46240234375,
+        "elevation_max_m": 1884.287109375,
+        "relief_p95_p5_m": 325.0272521972656,
+        "slope_p95_deg": 71.18170570440901
+      }
+    },
+    {
+      "site": "Emmental_forealpine_hills",
+      "stem": "swissalti3d_2025_2623-1200_2_2056_5728",
+      "spatial_key": "2623-1200",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2025_2623-1200_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 634.5338745117188,
+        "elevation_max_m": 660.9739379882812,
+        "relief_p95_p5_m": 23.475662231445312,
+        "slope_p95_deg": 27.312133072982736
+      }
+    },
+    {
+      "site": "Gotthard_alpine_pass",
+      "stem": "swissalti3d_2022_2685-1167_2_2056_5728",
+      "spatial_key": "2685-1167",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2022_2685-1167_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1644.0323486328125,
+        "elevation_max_m": 2070.83642578125,
+        "relief_p95_p5_m": 350.7021179199219,
+        "slope_p95_deg": 51.45455874771706
+      }
+    },
+    {
+      "site": "Glarus_steep_alpine_valley",
+      "stem": "swissalti3d_2026_2723-1211_2_2056_5728",
+      "spatial_key": "2723-1211",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2723-1211_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 471.70526123046875,
+        "elevation_max_m": 558.6234741210938,
+        "relief_p95_p5_m": 38.42671203613281,
+        "slope_p95_deg": 30.765971266425108
+      }
+    },
+    {
+      "site": "Diablerets_alpine_massif",
+      "stem": "swissalti3d_2021_2578-1133_2_2056_5728",
+      "spatial_key": "2578-1133",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2021_2578-1133_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1154.4674072265625,
+        "elevation_max_m": 1304.4075927734375,
+        "relief_p95_p5_m": 112.00033569335938,
+        "slope_p95_deg": 32.94444942133583
+      }
+    },
+    {
+      "site": "Toggenburg_forealpine_hills",
+      "stem": "swissalti3d_2026_2726-1229_2_2056_5728",
+      "spatial_key": "2726-1229",
+      "radius_deg": 0.012,
+      "ok": true,
+      "validation": {
+        "source": "C:\\Users\\le966\\Desktop\\work\\paper_a_blind_tiles\\swissalti3d_2026_2726-1229_2_2056_5728.tif",
+        "crs": "EPSG:2056",
+        "linear_units": "metre",
+        "linear_units_factor": 1.0,
+        "dx": 2.0,
+        "dy": 2.0,
+        "nodata": -9999.0,
+        "shape": [
+          256,
+          256
+        ],
+        "valid_frac": 1.0,
+        "epsg": 2056,
+        "source_shape": [
+          500,
+          500
+        ],
+        "center_shape": [
+          256,
+          256
+        ],
+        "center_valid_frac": 1.0,
+        "elevation_min_m": 1257.983642578125,
+        "elevation_max_m": 1485.8179931640625,
+        "relief_p95_p5_m": 159.77859497070312,
+        "slope_p95_deg": 40.903400154454204
+      }
+    }
+  ],
+  "download_failures": [
+    {
+      "site": "Zermatt_alpine_ridge",
+      "candidate": "swissalti3d_2024_2624-1096_2_2056_5728",
+      "stage": "download",
+      "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='data.geo.admin.ch', port=443): Max retries exceeded with url: /ch.swisstopo.swissalti3d/swissalti3d_2024_2624-1096/swissalti3d_2024_2624-1096_2_2056_5728.tif (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))\"))"
+    }
+  ]
+}

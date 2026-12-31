@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local raw DEM data and regenerated run directories
+data/v3.1_tiles/
+data/generated/
+results/v3.1_prepared/
+results/v3.1_run/
+
+# Raster data are not stored in this source repository
+*.tif
+*.tiff
+*.vrt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

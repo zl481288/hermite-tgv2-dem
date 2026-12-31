@@ -1,0 +1,801 @@
+{
+  "schema": "paper_a_external_usgs3dep_roster_v2_3",
+  "generated_utc": "2026-12-31T01:59:14.958640+00:00",
+  "source_api": "https://tnmaccess.nationalmap.gov/api/v1/products",
+  "dataset": "Digital Elevation Model (DEM) 1 meter",
+  "access": "public unauthenticated USGS National Map TNM Access API + S3 COG range reads",
+  "selection_policy": "User-specified natural landform coordinates; complete valid center preferred. If outside source bounds or nodata, deterministically clamp/search projected windows and alternate TNM acquisitions. No reconstruction metric was used in selection.",
+  "land_cover_note": "Coordinates were preselected as natural landforms. The DEM-only acquisition process does not claim an independent building/water mask; avoidance relies on preselected natural-region coordinates and complete bare-earth DEM coverage.",
+  "n_tiles": 5,
+  "target_output": {
+    "size": 256,
+    "dx_m": 2.0,
+    "dy_m": 2.0,
+    "method": "2x2 mean"
+  },
+  "tiles": [
+    {
+      "site": "Appalachian_forested_ridge",
+      "landform": "forested Appalachian ridge",
+      "requested_lon": -82.28,
+      "requested_lat": 35.76,
+      "nominal_requested_lon": -82.28,
+      "nominal_requested_lat": 35.76,
+      "coordinate_adjustment": "",
+      "requested_projected_x_m": 384285.0330774891,
+      "requested_projected_y_m": 3958084.9058948504,
+      "requested_source_row": 1921,
+      "requested_source_col": 4291,
+      "selection_reason": "clamped_nearest_complete_window",
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 17 x38y396 NC_Phase5_2018_A18",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NC_Phase5_2018_A18/TIFF/USGS_1M_17_x38y396_NC_Phase5_2018_A18.tif",
+          "status": "selected"
+        }
+      ],
+      "source_title": "USGS 1 Meter 17 x38y396 NC_Phase5_2018_A18",
+      "source_id": "627f3875d34e3bef0c9a32c9",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/NC_Phase5_2018_A18/TIFF/USGS_1M_17_x38y396_NC_Phase5_2018_A18.tif",
+      "source_meta_url": "https://www.sciencebase.gov/catalog/item/627f3875d34e3bef0c9a32c9",
+      "source_publication_date": "2022-05-12",
+      "source_last_updated": "2022-05-13T23:04:55.350-06:00",
+      "source_native_crs": "EPSG:26917",
+      "epsg": 26917,
+      "linear_units": "metre",
+      "linear_unit_factor": 1.0,
+      "source_dx_m": 1.0,
+      "source_dy_m": 1.0,
+      "source_raster_shape": [
+        10012,
+        10012
+      ],
+      "source_window_1m": {
+        "col_off": 4035,
+        "row_off": 1665,
+        "width": 512,
+        "height": 512
+      },
+      "selected_center_x_m": 384285.500023766,
+      "selected_center_y_m": 3958084.50000961,
+      "selected_center_row": 1921,
+      "selected_center_col": 4291,
+      "offset_from_requested_easting_m": 0.4669462768943049,
+      "offset_from_requested_northing_m": -0.40588524052873254,
+      "center_valid_frac_1m": 1.0,
+      "downsampling": "exact_nonoverlapping_2x2_block_mean",
+      "dx": 2.0,
+      "dy": 2.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "stats_1m": {
+        "z_min": 1573.412353515625,
+        "z_max": 1817.44482421875,
+        "z_mean": 1700.4528510258533,
+        "relief_p95_p5_m": 168.84883422851567,
+        "slope_p50_deg": 22.25000489136442,
+        "slope_p95_deg": 35.790812208680656,
+        "slope_max_deg": 72.60141805631355
+      },
+      "relief_p95_p5_m": 168.86279296875,
+      "slope_p95_deg": 34.58651168248575,
+      "stats_2m": {
+        "z_min": 1573.580810546875,
+        "z_max": 1817.2279052734375,
+        "z_mean": 1700.4528510347009,
+        "relief_p95_p5_m": 168.86279296875,
+        "slope_p50_deg": 21.970115162059464,
+        "slope_p95_deg": 34.58651168248575,
+        "slope_max_deg": 64.3914752897665
+      },
+      "stem": "usgs3dep_Appalachian_forested_ridge_epsg26917_x384286_y3958085_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_external_usgs3dep\\usgs3dep_Appalachian_forested_ridge_epsg26917_x384286_y3958085_2m.tif",
+      "bytes": 153416,
+      "sha256": "91241ce994c43a654c6d3e5c0ea60e28c701c5fb20741b3ee77e0bd724bb2da9",
+      "window_search_attempts": [
+        {
+          "candidate_reason": "clamped_nearest_complete_window",
+          "center_row": 1921,
+          "center_col": 4291,
+          "offset_easting_m": null,
+          "offset_northing_m": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "site": "Colorado_Rockies_valley",
+      "landform": "Colorado Rockies valley",
+      "requested_lon": -105.62,
+      "requested_lat": 40.32,
+      "nominal_requested_lon": -105.62,
+      "nominal_requested_lat": 40.32,
+      "coordinate_adjustment": "",
+      "requested_projected_x_m": 447324.6868452765,
+      "requested_projected_y_m": 4463459.48824557,
+      "requested_source_row": 6546,
+      "requested_source_col": 7330,
+      "selection_reason": "clamped_nearest_complete_window",
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 13 x44y447 CO_CameronPeakWildfire_2021_D21",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CameronPeakWildfire_2021_D21/TIFF/USGS_1M_13_x44y447_CO_CameronPeakWildfire_2021_D21.tif",
+          "status": "no_complete_512_window"
+        },
+        {
+          "item_index": 1,
+          "title": "USGS 1 Meter 13 x44y447 CO_DRCOG_2020_B20",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x44y447_CO_DRCOG_2020_B20.tif",
+          "status": "selected"
+        }
+      ],
+      "source_title": "USGS 1 Meter 13 x44y447 CO_DRCOG_2020_B20",
+      "source_id": "620de575d34e6c7e83baa0d8",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x44y447_CO_DRCOG_2020_B20.tif",
+      "source_meta_url": "https://www.sciencebase.gov/catalog/item/620de575d34e6c7e83baa0d8",
+      "source_publication_date": "2022-02-10",
+      "source_last_updated": "2022-02-16T23:04:40.181-07:00",
+      "source_native_crs": "EPSG:26913",
+      "epsg": 26913,
+      "linear_units": "metre",
+      "linear_unit_factor": 1.0,
+      "source_dx_m": 1.0,
+      "source_dy_m": 1.0,
+      "source_raster_shape": [
+        10012,
+        10012
+      ],
+      "source_window_1m": {
+        "col_off": 7074,
+        "row_off": 6290,
+        "width": 512,
+        "height": 512
+      },
+      "selected_center_x_m": 447324.50001254,
+      "selected_center_y_m": 4463459.499997602,
+      "selected_center_row": 6546,
+      "selected_center_col": 7330,
+      "offset_from_requested_easting_m": -0.18683273647911847,
+      "offset_from_requested_northing_m": 0.011752031743526459,
+      "center_valid_frac_1m": 1.0,
+      "downsampling": "exact_nonoverlapping_2x2_block_mean",
+      "dx": 2.0,
+      "dy": 2.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "stats_1m": {
+        "z_min": 2678.929931640625,
+        "z_max": 2755.19189453125,
+        "z_mean": 2697.226399465464,
+        "relief_p95_p5_m": 40.76412353515616,
+        "slope_p50_deg": 7.624577753932563,
+        "slope_p95_deg": 27.244548858913415,
+        "slope_max_deg": 62.464791262220636
+      },
+      "relief_p95_p5_m": 40.7386474609375,
+      "slope_p95_deg": 26.88482039684537,
+      "stats_2m": {
+        "z_min": 2678.943603515625,
+        "z_max": 2754.8115234375,
+        "z_mean": 2697.2263990864158,
+        "relief_p95_p5_m": 40.7386474609375,
+        "slope_p50_deg": 7.203469497989756,
+        "slope_p95_deg": 26.88482039684537,
+        "slope_max_deg": 55.20395677009023
+      },
+      "stem": "usgs3dep_Colorado_Rockies_valley_epsg26913_x447325_y4463459_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_external_usgs3dep\\usgs3dep_Colorado_Rockies_valley_epsg26913_x447325_y4463459_2m.tif",
+      "bytes": 134859,
+      "sha256": "ba8d030b2cfbab022ab9c4be04696e82b6e92acec18ae4ba99cf824652d15e9e",
+      "window_search_attempts": [
+        {
+          "candidate_reason": "clamped_nearest_complete_window",
+          "center_row": 6546,
+          "center_col": 7330,
+          "offset_easting_m": null,
+          "offset_northing_m": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "site": "Oregon_Coast_Range_forest",
+      "landform": "steep Oregon Coast Range forest slope",
+      "requested_lon": -123.62,
+      "requested_lat": 44.54,
+      "nominal_requested_lon": -123.62,
+      "nominal_requested_lat": 44.52,
+      "coordinate_adjustment": "Nominal point was about 176 m south of available 1 m product coverage and the adjacent southern query returned no complete tile; moved 0.02 deg north within the same Oregon Coast Range forest landform.",
+      "requested_projected_x_m": 450745.08898330893,
+      "requested_projected_y_m": 4932039.222311328,
+      "requested_source_row": 7966,
+      "requested_source_col": 751,
+      "selection_reason": "projected_offset_search",
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 10 x45y494 OR_WesternWildfires_A22",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/OR_WesternWildfires_A22/TIFF/USGS_1M_10_x45y494_OR_WesternWildfires_A22.tif",
+          "status": "selected"
+        }
+      ],
+      "source_title": "USGS 1 Meter 10 x45y494 OR_WesternWildfires_A22",
+      "source_id": "6892b9a2d4be0244121f82d0",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/OR_WesternWildfires_A22/TIFF/USGS_1M_10_x45y494_OR_WesternWildfires_A22.tif",
+      "source_meta_url": "https://www.sciencebase.gov/catalog/item/6892b9a2d4be0244121f82d0",
+      "source_publication_date": "2025-08-05",
+      "source_last_updated": "2025-08-05T20:29:10.417-06:00",
+      "source_native_crs": "EPSG:26910",
+      "epsg": 26910,
+      "linear_units": "metre",
+      "linear_unit_factor": 1.0,
+      "source_dx_m": 1.0,
+      "source_dy_m": 1.0,
+      "source_raster_shape": [
+        10012,
+        10012
+      ],
+      "source_window_1m": {
+        "col_off": 495,
+        "row_off": 4710,
+        "width": 512,
+        "height": 512
+      },
+      "selected_center_x_m": 450745.49996757787,
+      "selected_center_y_m": 4935039.500019642,
+      "selected_center_row": 4966,
+      "selected_center_col": 751,
+      "offset_from_requested_easting_m": 0.41098426893586293,
+      "offset_from_requested_northing_m": 3000.277708313428,
+      "center_valid_frac_1m": 1.0,
+      "downsampling": "exact_nonoverlapping_2x2_block_mean",
+      "dx": 2.0,
+      "dy": 2.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "stats_1m": {
+        "z_min": 233.29150390625,
+        "z_max": 391.01226806640625,
+        "z_mean": 308.40509970037965,
+        "relief_p95_p5_m": 137.6617340087891,
+        "slope_p50_deg": 21.130569104755466,
+        "slope_p95_deg": 39.931729030354184,
+        "slope_max_deg": 64.75660274593618
+      },
+      "relief_p95_p5_m": 137.66180801391602,
+      "slope_p95_deg": 38.69142565703129,
+      "stats_2m": {
+        "z_min": 233.30450439453125,
+        "z_max": 390.979736328125,
+        "z_mean": 308.40509976027533,
+        "relief_p95_p5_m": 137.66180801391602,
+        "slope_p50_deg": 21.024408840170654,
+        "slope_p95_deg": 38.69142565703129,
+        "slope_max_deg": 60.45922666926808
+      },
+      "stem": "usgs3dep_Oregon_Coast_Range_forest_epsg26910_x450745_y4935040_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_external_usgs3dep\\usgs3dep_Oregon_Coast_Range_forest_epsg26910_x450745_y4935040_2m.tif",
+      "bytes": 181982,
+      "sha256": "94fd9a9980125f5498e96dfc709a59fc2ff5135923d22d8e0444ccce1ba8b483",
+      "window_search_attempts": [
+        {
+          "candidate_reason": "clamped_nearest_complete_window",
+          "center_row": 7966,
+          "center_col": 751,
+          "offset_easting_m": null,
+          "offset_northing_m": null,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 1001,
+          "offset_easting_m": 250.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 501,
+          "offset_easting_m": -250.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7716,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 250.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8216,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": -250.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7716,
+          "center_col": 1001,
+          "offset_easting_m": 250.0,
+          "offset_northing_m": 250.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8216,
+          "center_col": 1001,
+          "offset_easting_m": 250.0,
+          "offset_northing_m": -250.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7716,
+          "center_col": 501,
+          "offset_easting_m": -250.0,
+          "offset_northing_m": 250.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8216,
+          "center_col": 501,
+          "offset_easting_m": -250.0,
+          "offset_northing_m": -250.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 1251,
+          "offset_easting_m": 500.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 251,
+          "offset_easting_m": -500.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7466,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8466,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": -500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7466,
+          "center_col": 1251,
+          "offset_easting_m": 500.0,
+          "offset_northing_m": 500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8466,
+          "center_col": 1251,
+          "offset_easting_m": 500.0,
+          "offset_northing_m": -500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7466,
+          "center_col": 251,
+          "offset_easting_m": -500.0,
+          "offset_northing_m": 500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8466,
+          "center_col": 251,
+          "offset_easting_m": -500.0,
+          "offset_northing_m": -500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 1501,
+          "offset_easting_m": 750.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 1,
+          "offset_easting_m": -750.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7216,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 750.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8716,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": -750.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 1751,
+          "offset_easting_m": 1000.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": -249,
+          "offset_easting_m": -1000.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 6966,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 1000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8966,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": -1000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 6966,
+          "center_col": 1751,
+          "offset_easting_m": 1000.0,
+          "offset_northing_m": 1000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8966,
+          "center_col": 1751,
+          "offset_easting_m": 1000.0,
+          "offset_northing_m": -1000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 6966,
+          "center_col": -249,
+          "offset_easting_m": -1000.0,
+          "offset_northing_m": 1000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 8966,
+          "center_col": -249,
+          "offset_easting_m": -1000.0,
+          "offset_northing_m": -1000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 2251,
+          "offset_easting_m": 1500.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": -749,
+          "offset_easting_m": -1500.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 6466,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 1500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 9466,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": -1500.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 2751,
+          "offset_easting_m": 2000.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": -1249,
+          "offset_easting_m": -2000.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 5966,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 2000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 9966,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": -2000.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": 3751,
+          "offset_easting_m": 3000.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 7966,
+          "center_col": -2249,
+          "offset_easting_m": -3000.0,
+          "offset_northing_m": 0.0,
+          "success": false
+        },
+        {
+          "candidate_reason": "projected_offset_search",
+          "center_row": 4966,
+          "center_col": 751,
+          "offset_easting_m": 0.0,
+          "offset_northing_m": 3000.0,
+          "success": true
+        }
+      ]
+    },
+    {
+      "site": "Sierra_Nevada_slope",
+      "landform": "Sierra Nevada mountain slope",
+      "requested_lon": -119.55,
+      "requested_lat": 37.82,
+      "nominal_requested_lon": -119.55,
+      "nominal_requested_lat": 37.82,
+      "coordinate_adjustment": "",
+      "requested_projected_x_m": 275552.14201937773,
+      "requested_projected_y_m": 4188907.717498969,
+      "requested_source_row": 1098,
+      "requested_source_col": 5558,
+      "selection_reason": "clamped_nearest_complete_window",
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS 1 Meter 11 x27y419 CA_YosemiteNP_2019_D19",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_YosemiteNP_2019_D19/TIFF/USGS_1M_11_x27y419_CA_YosemiteNP_2019_D19.tif",
+          "status": "selected"
+        }
+      ],
+      "source_title": "USGS 1 Meter 11 x27y419 CA_YosemiteNP_2019_D19",
+      "source_id": "60e48c27d34e2a7685ce5d0b",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_YosemiteNP_2019_D19/TIFF/USGS_1M_11_x27y419_CA_YosemiteNP_2019_D19.tif",
+      "source_meta_url": "https://www.sciencebase.gov/catalog/item/60e48c27d34e2a7685ce5d0b",
+      "source_publication_date": "2021-06-30",
+      "source_last_updated": "2021-07-06T13:37:44.476-06:00",
+      "source_native_crs": "EPSG:26911",
+      "epsg": 26911,
+      "linear_units": "metre",
+      "linear_unit_factor": 1.0,
+      "source_dx_m": 1.0,
+      "source_dy_m": 1.0,
+      "source_raster_shape": [
+        10012,
+        10012
+      ],
+      "source_window_1m": {
+        "col_off": 5302,
+        "row_off": 842,
+        "width": 512,
+        "height": 512
+      },
+      "selected_center_x_m": 275552.4996799163,
+      "selected_center_y_m": 4188907.5000402024,
+      "selected_center_row": 1098,
+      "selected_center_col": 5558,
+      "offset_from_requested_easting_m": 0.35766053857514635,
+      "offset_from_requested_northing_m": -0.2174587664194405,
+      "center_valid_frac_1m": 1.0,
+      "downsampling": "exact_nonoverlapping_2x2_block_mean",
+      "dx": 2.0,
+      "dy": 2.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "stats_1m": {
+        "z_min": 2586.878173828125,
+        "z_max": 2773.6201171875,
+        "z_mean": 2664.812029261142,
+        "relief_p95_p5_m": 129.13188476562482,
+        "slope_p50_deg": 19.429625150610484,
+        "slope_p95_deg": 32.33982072664386,
+        "slope_max_deg": 70.99163690749799
+      },
+      "relief_p95_p5_m": 129.16302490234375,
+      "slope_p95_deg": 31.32891336923012,
+      "stats_2m": {
+        "z_min": 2587.06103515625,
+        "z_max": 2773.35791015625,
+        "z_mean": 2664.8120294883847,
+        "relief_p95_p5_m": 129.16302490234375,
+        "slope_p50_deg": 19.35967765612364,
+        "slope_p95_deg": 31.32891336923012,
+        "slope_max_deg": 61.09952359502591
+      },
+      "stem": "usgs3dep_Sierra_Nevada_slope_epsg26911_x275552_y4188908_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_external_usgs3dep\\usgs3dep_Sierra_Nevada_slope_epsg26911_x275552_y4188908_2m.tif",
+      "bytes": 140916,
+      "sha256": "38c0fbcd875a1fed0d8a256c2e001db226f177c643f657f2c5fd37c49f403f56",
+      "window_search_attempts": [
+        {
+          "candidate_reason": "clamped_nearest_complete_window",
+          "center_row": 1098,
+          "center_col": 5558,
+          "offset_easting_m": null,
+          "offset_northing_m": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "site": "Ozark_dissected_hills",
+      "landform": "dissected Ozark forested hills",
+      "requested_lon": -93.35,
+      "requested_lat": 35.95,
+      "nominal_requested_lon": -93.35,
+      "nominal_requested_lat": 35.95,
+      "coordinate_adjustment": "",
+      "requested_projected_x_m": 468435.3702998621,
+      "requested_projected_y_m": 3978459.3454543366,
+      "requested_source_row": 1546,
+      "requested_source_col": 8441,
+      "selection_reason": "clamped_nearest_complete_window",
+      "product_selection_log": [
+        {
+          "item_index": 0,
+          "title": "USGS one meter x46y398 AR North Corridor B1 2017",
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/AR_North_Corridor_B1_2017/TIFF/USGS_one_meter_x46y398_AR_North_Corridor_B1_2017.tif",
+          "status": "selected"
+        }
+      ],
+      "source_title": "USGS one meter x46y398 AR North Corridor B1 2017",
+      "source_id": "5eaa4d0a82cefae35a22012d",
+      "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/AR_North_Corridor_B1_2017/TIFF/USGS_one_meter_x46y398_AR_North_Corridor_B1_2017.tif",
+      "source_meta_url": "https://www.sciencebase.gov/catalog/item/5eaa4d0a82cefae35a22012d",
+      "source_publication_date": "2020-03-30",
+      "source_last_updated": "2020-11-16T17:39:03.032-07:00",
+      "source_native_crs": "EPSG:26915",
+      "epsg": 26915,
+      "linear_units": "metre",
+      "linear_unit_factor": 1.0,
+      "source_dx_m": 1.0,
+      "source_dy_m": 1.0,
+      "source_raster_shape": [
+        10012,
+        10012
+      ],
+      "source_window_1m": {
+        "col_off": 8185,
+        "row_off": 1290,
+        "width": 512,
+        "height": 512
+      },
+      "selected_center_x_m": 468435.5,
+      "selected_center_y_m": 3978459.5,
+      "selected_center_row": 1546,
+      "selected_center_col": 8441,
+      "offset_from_requested_easting_m": 0.12970013788435608,
+      "offset_from_requested_northing_m": 0.15454566339030862,
+      "center_valid_frac_1m": 1.0,
+      "downsampling": "exact_nonoverlapping_2x2_block_mean",
+      "dx": 2.0,
+      "dy": 2.0,
+      "shape": [
+        256,
+        256
+      ],
+      "valid_frac": 1.0,
+      "stats_1m": {
+        "z_min": 501.3160705566406,
+        "z_max": 651.046630859375,
+        "z_mean": 578.9126405980205,
+        "relief_p95_p5_m": 104.73148193359361,
+        "slope_p50_deg": 16.828917426237254,
+        "slope_p95_deg": 35.546620595510774,
+        "slope_max_deg": 71.08853394007292
+      },
+      "relief_p95_p5_m": 104.75628662109375,
+      "slope_p95_deg": 34.684108314154244,
+      "stats_2m": {
+        "z_min": 501.4293518066406,
+        "z_max": 650.8366088867188,
+        "z_mean": 578.9126405259594,
+        "relief_p95_p5_m": 104.75628662109375,
+        "slope_p50_deg": 16.565372838212205,
+        "slope_p95_deg": 34.684108314154244,
+        "slope_max_deg": 66.97816431982804
+      },
+      "stem": "usgs3dep_Ozark_dissected_hills_epsg26915_x468436_y3978460_2m",
+      "file": "C:\\Users\\le966\\Desktop\\work\\paper_a_external_usgs3dep\\usgs3dep_Ozark_dissected_hills_epsg26915_x468436_y3978460_2m.tif",
+      "bytes": 167186,
+      "sha256": "31d9f87902c03e1c281f1db0d3a161bb536a81418549349dea11a5522814d0ef",
+      "window_search_attempts": [
+        {
+          "candidate_reason": "clamped_nearest_complete_window",
+          "center_row": 1546,
+          "center_col": 8441,
+          "offset_easting_m": null,
+          "offset_northing_m": null,
+          "success": true
+        }
+      ]
+    }
+  ]
+}

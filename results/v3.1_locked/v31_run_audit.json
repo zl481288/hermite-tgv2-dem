@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 1500.2233866000024,
+  "n_rows": 720,
+  "n_cells_per_condition": 30,
+  "plot_stems": [
+    "swissalti3d_2024_2610-1114_2_2056_5728",
+    "swissalti3d_2025_2635-1159_2_2056_5728",
+    "usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m",
+    "usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m"
+  ],
+  "protocol_sha256": "2cd137752de38e1ba308b30bd30bed68ff07bd86d422fad95f98ced102a251a8"
+}

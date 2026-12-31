@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "hermite-tgv2-dem: MAD-prefiltered density-adaptive Hermite/TGV2 DEM reconstruction"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Long
+    email: le9667566@gmail.com
+version: "3.1.0"
+date-released: "2026-12-31"
+license: MIT

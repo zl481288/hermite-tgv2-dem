@@ -1,0 +1,362 @@
+[CELL 1] Switzerland corrupt_outlier10 swissalti3d_2025_2635-1159_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 2] Switzerland clean_outlier00 swissalti3d_2025_2635-1159_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 3] Switzerland corrupt_outlier10 swissalti3d_2025_2635-1159_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 4] Switzerland clean_outlier00 swissalti3d_2025_2635-1159_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 5] Switzerland corrupt_outlier10 swissalti3d_2024_2610-1114_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 6] Switzerland clean_outlier00 swissalti3d_2024_2610-1114_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 7] Switzerland corrupt_outlier10 swissalti3d_2024_2610-1114_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 8] Switzerland clean_outlier00 swissalti3d_2024_2610-1114_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 9] Switzerland corrupt_outlier10 swissalti3d_2021_2508-1162_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 10] Switzerland clean_outlier00 swissalti3d_2021_2508-1162_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 11] Switzerland corrupt_outlier10 swissalti3d_2021_2508-1162_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 12] Switzerland clean_outlier00 swissalti3d_2021_2508-1162_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 13] Switzerland corrupt_outlier10 swissalti3d_2022_2638-1207_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 14] Switzerland clean_outlier00 swissalti3d_2022_2638-1207_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 15] Switzerland corrupt_outlier10 swissalti3d_2022_2638-1207_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 16] Switzerland clean_outlier00 swissalti3d_2022_2638-1207_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 17] Switzerland corrupt_outlier10 swissalti3d_2021_2573-1144_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 18] Switzerland clean_outlier00 swissalti3d_2021_2573-1144_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 19] Switzerland corrupt_outlier10 swissalti3d_2021_2573-1144_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 20] Switzerland clean_outlier00 swissalti3d_2021_2573-1144_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 21] Switzerland corrupt_outlier10 swissalti3d_2023_2735-1153_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 22] Switzerland clean_outlier00 swissalti3d_2023_2735-1153_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 23] Switzerland corrupt_outlier10 swissalti3d_2023_2735-1153_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 24] Switzerland clean_outlier00 swissalti3d_2023_2735-1153_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 25] Switzerland corrupt_outlier10 swissalti3d_2023_2784-1186_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 26] Switzerland clean_outlier00 swissalti3d_2023_2784-1186_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 27] Switzerland corrupt_outlier10 swissalti3d_2023_2784-1186_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 28] Switzerland clean_outlier00 swissalti3d_2023_2784-1186_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 29] Switzerland corrupt_outlier10 swissalti3d_2023_2822-1168_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 30] Switzerland clean_outlier00 swissalti3d_2023_2822-1168_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 31] Switzerland corrupt_outlier10 swissalti3d_2023_2822-1168_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 32] Switzerland clean_outlier00 swissalti3d_2023_2822-1168_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 33] Switzerland corrupt_outlier10 swissalti3d_2025_2570-1219_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 34] Switzerland clean_outlier00 swissalti3d_2025_2570-1219_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 35] Switzerland corrupt_outlier10 swissalti3d_2025_2570-1219_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 36] Switzerland clean_outlier00 swissalti3d_2025_2570-1219_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 37] Switzerland corrupt_outlier10 swissalti3d_2022_2650-1200_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 38] Switzerland clean_outlier00 swissalti3d_2022_2650-1200_2_2056_5728 seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 39] Switzerland corrupt_outlier10 swissalti3d_2022_2650-1200_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 40] Switzerland clean_outlier00 swissalti3d_2022_2650-1200_2_2056_5728 seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 41] United_States corrupt_outlier10 usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 42] United_States clean_outlier00 usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 43] United_States corrupt_outlier10 usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 44] United_States clean_outlier00 usgs3dep_White_Mountains_New_Hampshire_epsg26919_x315971_y4887773_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 45] United_States corrupt_outlier10 usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 46] United_States clean_outlier00 usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 47] United_States corrupt_outlier10 usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 48] United_States clean_outlier00 usgs3dep_Gallatin_Range_Northern_Rockies_MT_epsg26912_x495090_y5032943_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 49] United_States corrupt_outlier10 usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 50] United_States clean_outlier00 usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 51] United_States corrupt_outlier10 usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 52] United_States clean_outlier00 usgs3dep_Cascades_Kittitas_Washington_epsg26910_x619242_y5249716_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 53] United_States corrupt_outlier10 usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 54] United_States clean_outlier00 usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 55] United_States corrupt_outlier10 usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 56] United_States clean_outlier00 usgs3dep_Wasatch_Range_Utah_epsg26912_x447504_y4488990_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 57] United_States corrupt_outlier10 usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 58] United_States clean_outlier00 usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m seed=42
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 59] United_States corrupt_outlier10 usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[CELL 60] United_States clean_outlier00 usgs3dep_Allegheny_Plateau_Pennsylvania_epsg26917_x716883_y4458625_2m seed=43
+    Frozen_Huber_L2g
+    TV1_ValHuber
+    MAD_Prefilter_TGV
+    MAD_Prefilter_TV1
+    MAD_Prefilter_TGV_lam_g0
+[DONE] C:\Users\le966\Doubao\chats\2026-12-30\new-chat-10\paper_a_v3_1_fresh_holdout\V3_1_HOLDOUT_REPORT.md elapsed=1500.2s
+[DECISION] NO_CONFIRMATORY_GO
